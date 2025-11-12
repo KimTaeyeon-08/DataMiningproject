@@ -1,0 +1,31 @@
+{
+  "model": {
+    "model_name": "Logistic Regression",
+    "threshold": 0.65
+  },
+  "metrics": {
+    "accuracy": 0.8564814814814815,
+    "precision": 0.5476190476190477,
+    "recall": 0.6571428571428571,
+    "f1": 0.5974025974025974,
+    "roc_auc": 0.8486187845303867
+  },
+  "top_features": {
+    "YearsSinceLastPromotion": 1.855405632894756,
+    "YearsWithCurrManager": 1.7215445372210498,
+    "JobRole_Research Director": 1.4898839889076034,
+    "YearsInCurrentRole": 1.3149995791913403,
+    "NumCompaniesWorked": 1.2625841847927952,
+    "OverTime_Yes": 1.2594018220123335,
+    "JobInvolvement": 1.2488392729412094,
+    "TotalWorkingYears": 1.1580591706911054,
+    "YearsAtCompany": 1.1233668138474093,
+    "BusinessTravel_Travel_Frequently": 1.1153114702783788
+  },
+  "artifacts": {
+    "roc_curve_png": "/Users/taeyeonkim/Desktop/IBM Test/artifacts/roc_curve.png",
+    "confusion_matrix_png": "/Users/taeyeonkim/Desktop/IBM Test/artifacts/confusion_matrix.png",
+    "pr_curve_png": "/Users/taeyeonkim/Desktop/IBM Test/artifacts/pr_curve.png",
+    "model_path": "/Users/taeyeonkim/Desktop/IBM Test/artifacts/best_model_overall.joblib"
+  }
+}
